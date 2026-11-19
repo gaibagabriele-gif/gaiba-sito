@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaiba Gabriele – Textiles Solutions | Textile sales agency, Bologna</title>
+<meta name="description" content="Textile sales agency and external sales office for mills: market analysis, brand positioning, sales and account management. Showroom in Bologna, Central-Northern Italy.">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Gaiba Gabriele – Textiles Solutions">
+<meta property="og:description" content="Your external sales office in Central-Northern Italy. Showroom in Bologna.">
+<meta property="og:image" content="https://gaiba.eu/og.jpg">
+<meta property="og:url" content="https://gaiba.eu/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#3C3C3C;--sand:#D9C6A5;--smoke:#617177;--canvas:#F4F0EA;--brick:#A23E48;--line:rgba(60,60,60,.14)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--canvas) url(canvas.jpg) center/420px repeat;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--smoke);font-weight:600}
+h2{font-family:"Libre Baskerville",Georgia,serif;font-weight:400;font-size:clamp(1.7rem,3.5vw,2.5rem);line-height:1.2;margin:12px 0 20px;text-wrap:balance}
+.lead{max-width:60ch;font-size:1.05rem;opacity:.85}
+section{padding:96px 0}
+@media(max-width:600px){section{padding:64px 0}}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:rgba(244,240,234,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand b{font-weight:700}
+.brand small{display:block;font-size:.7rem;color:var(--smoke);letter-spacing:.12em;text-transform:uppercase}
+.links{display:flex;gap:26px;align-items:center;font-size:.9rem;font-weight:500}
+.links a{text-decoration:none;opacity:.8}
+.links a:hover{opacity:1}
+.lang{border:1px solid var(--line);background:none;border-radius:20px;padding:6px 12px;font:inherit;font-size:.75rem;cursor:pointer;color:var(--ink)}
+.lang .on{font-weight:700}
+@media(max-width:820px){.links a{display:none}}
+
+/* hero */
+.hero{padding:72px 0 88px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center}
+.hero h1{font-family:"Libre Baskerville",Georgia,serif;font-weight:400;font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.12;max-width:15ch;margin:18px 0 22px;text-wrap:balance}
+.hero h1 em{color:var(--smoke)}
+.hero p{max-width:50ch;font-size:1.08rem;opacity:.85}
+.btns{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;padding:14px 24px;border-radius:40px;text-decoration:none;font-weight:600;font-size:.95rem;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.dark{background:var(--ink);color:var(--canvas)}
+.btn.ghost{border:1px solid var(--ink)}
+.stats{display:flex;gap:44px;margin-top:56px;flex-wrap:wrap}
+.stats b{display:block;font-family:"Libre Baskerville",serif;font-size:1.9rem;font-weight:400;line-height:1.2}
+.stats span{font-size:.85rem;color:var(--smoke)}
+.hero-pic{display:grid;place-items:center}
+.hero-logo{width:min(320px,80%);height:auto;aspect-ratio:1;border-radius:50%;box-shadow:0 30px 60px -22px rgba(60,60,60,.4)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:32px}.hero-pic{display:none}}
+
+/* about */
+.about{background:#fff}
+.grid2{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:start}
+@media(max-width:860px){.grid2{grid-template-columns:1fr;gap:40px}}
+.team{display:grid;gap:14px}
+.person{display:flex;gap:18px;align-items:center;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--canvas)}
+.avatar{width:64px;height:64px;border-radius:50%;background:var(--sand);display:grid;place-items:center;font-family:"Libre Baskerville",serif;font-size:1.1rem;flex:none;object-fit:cover}
+.person b{display:block;font-size:1.05rem}
+.person span{font-size:.88rem;color:var(--smoke)}
+
+/* area */
+.area{padding:48px;border-radius:20px;background:var(--sand);display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.map-it{width:100%;max-width:380px;justify-self:center}
+@media(max-width:860px){.area{grid-template-columns:1fr}.map-it{max-width:300px}}
+.area .lead{opacity:.9}
+.area .eyebrow{color:var(--ink)}
+@media(max-width:600px){.area{padding:28px}}
+.regions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.regions span{padding:8px 16px;border-radius:30px;background:#fff;border:1px solid var(--line);font-size:.9rem;font-weight:500}
+
+/* services */
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px}
+@media(max-width:980px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cards{grid-template-columns:1fr}}
+.card{border-top:3px solid var(--smoke)}
+.card{padding:30px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+.card h3{font-size:1.15rem;margin-bottom:8px}
+.card p{font-size:.95rem;opacity:.8}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:32px;max-width:900px}
+.gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+@media(max-width:600px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.gallery img:nth-child(n+4){display:none}}
+
+/* suppliers */
+.suppliers{background:var(--ink);color:var(--canvas)}
+.suppliers .eyebrow{color:var(--sand)}
+.suppliers .lead{opacity:.75}
+.cat{margin-top:48px}
+.cat h4{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sand);font-weight:600;padding-bottom:14px;border-bottom:1px solid rgba(244,240,234,.2)}
+.names{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));column-gap:24px}
+.names a,.names div{display:block;padding:18px 0;border-bottom:1px solid rgba(244,240,234,.12);font-size:1.05rem;font-weight:500;text-decoration:none}
+.names a span::after{content:" ↗";opacity:.4;font-size:.85em;transition:opacity .15s}
+.names a:hover{color:var(--sand)}
+.names a:hover span::after{opacity:1}
+.names small{display:block;font-size:.8rem;opacity:.55;font-weight:400}
+
+/* gater */
+.gater .box{display:grid;grid-template-columns:260px 1fr;gap:48px;align-items:center;padding:48px;border-radius:20px;background:#fff;border:1px solid var(--line)}
+.gater .box img{width:100%}
+@media(max-width:700px){.gater .box{grid-template-columns:1fr;padding:32px;gap:24px}.gater .box img{max-width:200px}}
+.gater a.more{display:inline-block;margin-top:16px;font-weight:600;color:var(--brick);text-decoration:none}
+
+/* contact */
+.contact{background:#fff}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:40px}
+@media(max-width:860px){.cgrid{grid-template-columns:1fr}}
+.cl{list-style:none;display:grid;gap:22px}
+.cl li span{display:block;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--smoke);margin-bottom:2px}
+.cl a{text-decoration:none;font-size:1.1rem;font-weight:500}
+.cl a:hover{color:var(--brick)}
+.map{border-radius:16px;overflow:hidden;border:1px solid var(--line);min-height:320px;background:var(--canvas)}
+.map iframe{width:100%;height:100%;min-height:320px;border:0;filter:grayscale(.5)}
+
+footer{padding:36px 0;font-size:.82rem;color:var(--smoke)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.wa{position:fixed;right:20px;bottom:20px;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.18);z-index:20}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Gaiba Gabriele">
+      <img src="logo.png" width="42" height="42" alt="Logo G.G">
+      <div><b>Gaiba Gabriele</b><small>Textiles Solutions</small></div>
+    </a>
+    <nav class="links">
+      <a href="#servizi" data-t="nav0">Servizi</a>
+      <a href="#chi-siamo" data-t="nav1">Chi siamo</a>
+      <a href="#showroom">Showroom</a>
+      <a href="#fornitori" data-t="nav2">Aziende</a>
+      <a href="#gater">Gater</a>
+      <a href="#contatti" data-t="nav3">Contatti</a>
+      <button class="lang" onclick="toggleLang()" aria-label="Lingua"><span id="l-en" class="on">EN</span> / <span id="l-it">IT</span></button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow" data-t="h_eye">Agenzia di rappresentanza · Centro-Nord Italia</span>
+      <h1 data-t="h_title">Il vostro ufficio commerciale <em>esterno</em> nel Centro-Nord.</h1>
+      <p data-t="h_sub">Rappresentiamo tessiture e produttori italiani ed europei lavorando come il loro reparto commerciale: conosciamo i clienti, leggiamo il mercato e costruiamo insieme la proposta giusta.</p>
+      <div class="btns">
+        <a class="btn dark" href="#contatti" data-t="h_cta1">Lavoriamo insieme</a>
+        <a class="btn ghost" href="#servizi" data-t="h_cta2">Cosa facciamo per le aziende</a>
+      </div>
+      <div class="stats">
+        <div><b>2004</b><span data-t="s1">nel tessile</span></div>
+        <div><b>Bologna</b><span data-t="s2">showroom</span></div>
+        <div><b>Centro-Nord</b><span data-t="s3">zona di competenza</span></div>
+      </div>
+    </div>
+    <div class="hero-pic">
+      <img class="hero-logo" src="logo.png" alt="G.G Gaiba Gabriele" width="480" height="480">
+    </div>
+  </div>
+</section>
+
+<section id="servizi">
+  <div class="wrap">
+    <span class="eyebrow" data-t="v_eye">Per le aziende tessili</span>
+    <h2 data-t="v_title">Più di un rappresentante: un servizio commerciale completo.</h2>
+    <p class="lead" data-t="v_sub">Ogni giorno siamo dai clienti. Quello che vediamo e sentiamo diventa lavoro condiviso con voi, dalla collezione alla consegna.</p>
+    <div class="cards c4">
+      <div class="card"><h3 data-t="c1t">Analisi di mercato</h3><p data-t="c1p">Riportiamo dal campo cosa chiedono i clienti: articoli, prezzi, tempi e tendenze di consumo, trasformati in indicazioni concrete.</p></div>
+      <div class="card"><h3 data-t="c2t">Posizionamento del brand</h3><p data-t="c2p">Vi aiutiamo a definire dove collocarvi nel mercato: quali clienti, quale fascia di prezzo, quale messaggio.</p></div>
+      <div class="card"><h3 data-t="c3t">Ottimizzazione della proposta</h3><p data-t="c3p">Lavoriamo con voi sulla collezione per portare a ogni cliente gli articoli giusti, in base alle sue caratteristiche di consumo.</p></div>
+      <div class="card"><h3 data-t="c4t">Vendita e gestione clienti</h3><p data-t="c4p">Visite, showroom, campionature, ordini e consegne, seguiti da un back office dedicato fino all'arrivo della merce.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap"><div class="area">
+    <div>
+      <span class="eyebrow" data-t="z_eye">Zona di competenza</span>
+      <h2 data-t="z_title">Centro-Nord Italia, con base a Bologna.</h2>
+      <p class="lead" data-t="z_p">Copriamo con visite dirette brand, uffici stile e confezionisti delle principali regioni del Centro-Nord.</p>
+      <div class="regions">
+        <span>Emilia-Romagna</span><span>Lombardia</span><span>Veneto</span><span>Piemonte</span><span>Liguria</span><span>Toscana</span><span>Marche</span><span>Umbria</span>
+      </div>
+    </div>
+    <svg class="map-it" viewBox="0 0 568 662" role="img" aria-label="Mappa dell'Italia con evidenziata la zona Centro-Nord e Bologna">
+<defs><pattern id="dt" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="1.6" fill="#617177" opacity=".6"/></pattern>
+<clipPath id="zn"><path d="M-30.1 -38.0 L-30.1 299.2 L235.2 299.2 L255.2 277.0 L277.5 295.0 L299.8 292.0 L313.2 277.0 L322.1 271.0 L344.4 268.6 L438.1 268.6 L438.1 -38.0Z"/></clipPath></defs>
+<g fill="url(#dt)"><path d="M60.4 214.6 L82.7 209.2 L102.7 183.4 L122.8 177.4 L148.2 188.8 L162.9 196.0 L181.7 209.8 L184.3 229.0 L192.8 266.2 L212.9 280.0 L220.9 289.0 L219.6 298.0 L250.8 316.6 L272.6 338.2 L287.8 355.0 L306.5 368.2 L329.7 369.4 L344.4 376.0 L360.0 391.6 L363.6 407.2 L382.8 401.8 L389.0 427.0 L406.8 440.2 L421.6 437.8 L428.7 453.4 L439.4 480.4 L447.0 508.0 L430.9 524.8 L425.1 547.0 L422.4 555.4 L426.9 566.2 L440.7 566.8 L451.4 544.0 L462.6 520.6 L487.1 508.0 L488.4 497.2 L487.1 478.0 L460.3 457.0 L478.2 418.0 L493.3 413.8 L509.4 424.0 L526.8 438.4 L543.3 454.0 L549.1 433.0 L527.2 404.8 L524.6 403.6 L500.5 388.0 L476.8 374.2 L451.0 362.8 L434.5 344.2 L446.1 329.2 L432.7 326.2 L409.1 326.8 L393.0 322.0 L380.5 315.4 L358.2 294.4 L343.5 265.0 L327.5 224.8 L300.3 207.4 L285.1 198.4 L272.2 176.8 L283.3 145.0 L272.2 128.8 L274.9 116.2 L298.9 106.0 L321.2 101.2 L327.9 94.0 L338.6 103.0 L337.7 106.0 L344.4 97.0 L331.0 85.0 L325.7 70.0 L333.3 55.0 L335.9 50.8 L304.3 46.0 L277.5 40.0 L266.4 22.0 L246.3 23.2 L237.4 22.0 L219.6 34.0 L191.5 29.8 L190.6 50.2 L176.3 46.0 L139.3 52.0 L125.9 82.0 L125.9 92.2 L112.6 76.0 L101.4 55.0 L88.0 67.0 L74.7 86.8 L36.8 91.0 L31.0 92.2 L43.4 127.0 L20.3 136.0 L36.8 160.0 L30.1 172.0 L50.1 193.0Z"/><path d="M418.0 550.6 L404.2 548.8 L382.3 553.0 L349.8 559.6 L320.3 554.8 L292.2 551.2 L282.4 560.8 L279.3 574.0 L286.0 583.0 L307.9 592.0 L330.1 605.8 L360.0 618.4 L386.8 638.8 L399.3 640.6 L406.4 617.8 L403.3 608.2 L397.5 592.0 L406.4 571.0Z"/><path d="M132.6 367.6 L148.2 386.8 L162.9 410.2 L157.1 445.6 L149.1 496.0 L130.8 489.4 L119.7 509.2 L97.8 499.0 L101.4 457.0 L105.9 448.0 L98.3 439.0 L102.3 424.6 L95.2 408.4 L88.5 408.4 L91.2 385.0 L99.2 391.6 L113.0 387.4 L134.4 367.6Z"/></g>
+<path d="M60.4 214.6 L82.7 209.2 L102.7 183.4 L122.8 177.4 L148.2 188.8 L162.9 196.0 L181.7 209.8 L184.3 229.0 L192.8 266.2 L212.9 280.0 L220.9 289.0 L219.6 298.0 L250.8 316.6 L272.6 338.2 L287.8 355.0 L306.5 368.2 L329.7 369.4 L344.4 376.0 L360.0 391.6 L363.6 407.2 L382.8 401.8 L389.0 427.0 L406.8 440.2 L421.6 437.8 L428.7 453.4 L439.4 480.4 L447.0 508.0 L430.9 524.8 L425.1 547.0 L422.4 555.4 L426.9 566.2 L440.7 566.8 L451.4 544.0 L462.6 520.6 L487.1 508.0 L488.4 497.2 L487.1 478.0 L460.3 457.0 L478.2 418.0 L493.3 413.8 L509.4 424.0 L526.8 438.4 L543.3 454.0 L549.1 433.0 L527.2 404.8 L524.6 403.6 L500.5 388.0 L476.8 374.2 L451.0 362.8 L434.5 344.2 L446.1 329.2 L432.7 326.2 L409.1 326.8 L393.0 322.0 L380.5 315.4 L358.2 294.4 L343.5 265.0 L327.5 224.8 L300.3 207.4 L285.1 198.4 L272.2 176.8 L283.3 145.0 L272.2 128.8 L274.9 116.2 L298.9 106.0 L321.2 101.2 L327.9 94.0 L338.6 103.0 L337.7 106.0 L344.4 97.0 L331.0 85.0 L325.7 70.0 L333.3 55.0 L335.9 50.8 L304.3 46.0 L277.5 40.0 L266.4 22.0 L246.3 23.2 L237.4 22.0 L219.6 34.0 L191.5 29.8 L190.6 50.2 L176.3 46.0 L139.3 52.0 L125.9 82.0 L125.9 92.2 L112.6 76.0 L101.4 55.0 L88.0 67.0 L74.7 86.8 L36.8 91.0 L31.0 92.2 L43.4 127.0 L20.3 136.0 L36.8 160.0 L30.1 172.0 L50.1 193.0Z" fill="#617177" clip-path="url(#zn)"/>
+<circle cx="230.3" cy="172.6" r="22" fill="#A23E48" opacity=".35"/><circle cx="230.3" cy="172.6" r="10" fill="#A23E48" stroke="#fff" stroke-width="3"/>
+<text x="244.3" y="160.6" font-family="Manrope,sans-serif" font-size="30" font-weight="700" fill="#F4F0EA">Bologna</text>
+</svg>
+  </div></div>
+</section>
+
+<section class="about" id="chi-siamo">
+  <div class="wrap grid2">
+    <div>
+      <span class="eyebrow" data-t="a_eye">Chi siamo</span>
+      <h2 data-t="a_title">Esperienza sul campo, a servizio di fornitori e clienti.</h2>
+      <p class="lead" data-t="a_p1">Gabriele Gaiba lavora nel tessile dal 2004: prima in una grande agenzia italiana, poi con un'attività propria. Dal 2023 la squadra si è rafforzata con Luca Vitali, sales manager con quarant'anni di esperienza nel settore.</p>
+      <p class="lead" style="margin-top:16px" data-t="a_p2">Una squadra piccola e diretta: chi visita i clienti è la stessa persona che parla con le aziende, così le informazioni non si perdono per strada.</p>
+    </div>
+    <div class="team">
+      <div class="person"><img class="avatar" src="gabriele.jpg" alt="Gabriele Gaiba"><div><b>Gabriele Gaiba</b><span>Founder &amp; Sales Manager</span></div></div>
+      <div class="person"><div class="avatar">LV</div><div><b>Luca Vitali</b><span>CFO &amp; Senior Sales Manager</span></div></div>
+      <div class="person"><div class="avatar">G</div><div><b>Gloria</b><span data-t="t_bo">Back office · ordini e comunicazione</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="showroom">
+  <div class="wrap">
+    <span class="eyebrow" data-t="sh_eye">Per i clienti · Showroom</span>
+    <h2 data-t="sh_title">Le collezioni, dal vivo.</h2>
+    <p class="lead" data-t="sh_p">Per brand e confezionisti: più tessiture in un unico spazio a Bologna, un solo interlocutore e campionari da toccare con mano. Si riceve su appuntamento.</p>
+    <div class="gallery">
+      <img src="showroom-tavolo.jpg" alt="Il tavolo di lavoro con i campionari">
+      <img src="showroom-campionari.jpg" alt="La sala campionari">
+      <img src="ingresso-interno.jpg" alt="L'ingresso visto dall'interno">
+      <img src="ingresso-telefoni.jpg" alt="I telefoni d'epoca all'ingresso">
+      <img src="ingresso-fiori.jpg" alt="L'ingresso in Via de' Gandolfi">
+    </div>
+  </div>
+</section>
+
+<section class="suppliers" id="fornitori">
+  <div class="wrap">
+    <span class="eyebrow" data-t="f_eye">Aziende rappresentate</span>
+    <h2 data-t="f_title">Partner scelti per qualità e affidabilità.</h2>
+    <p class="lead" data-t="f_sub">Tessiture e produttori italiani ed europei con cui lavoriamo in mandato. Cliccate sul nome per visitare il loro sito.</p>
+    <div class="cat">
+      <h4 data-t="f_cat1">Tessuti</h4>
+      <div class="names">
+        <a href="https://www.erica-it.com/" target="_blank" rel="noopener"><span>Bloom-Lab</span><small>Erica Industria Tessile</small></a>
+        <a href="https://www.cortimarcello.com" target="_blank" rel="noopener"><span>Corti Marcello</span><small>Lanificio · Prato</small></a>
+        <a href="https://boselli.it/it/" target="_blank" rel="noopener"><span>E. Boselli</span></a>
+        <a href="https://www.eusebio.it/" target="_blank" rel="noopener"><span>Eusebio</span><small>Eusebio Moda · Confidence</small></a>
+        <a href="https://faisa.it" target="_blank" rel="noopener"><span>Faisa</span></a>
+        <a href="https://www.italianconverter.it" target="_blank" rel="noopener"><span>Italian Converter</span></a>
+        <a href="https://jackytex.it" target="_blank" rel="noopener"><span>Jackytex</span></a>
+        <a href="https://lariotex.com/it" target="_blank" rel="noopener"><span>Lariotex</span></a>
+        <a href="https://www.delprato.com/" target="_blank" rel="noopener"><span>Manifattura Del Prato</span><small>Montemurlo · Prato</small></a>
+        <a href="https://www.mileta.cz/index_en.php" target="_blank" rel="noopener"><span>Mileta</span><small>Repubblica Ceca</small></a>
+        <a href="https://www.monti.it/" target="_blank" rel="noopener"><span>Monti Group</span><small>Tessitura Monti</small></a>
+        <a href="https://www.pasquastyle.it" target="_blank" rel="noopener"><span>Pasqua</span><small>Pasqua Style</small></a>
+        <a href="https://www.tessilgodi.it" target="_blank" rel="noopener"><span>Tessilgodi</span></a>
+      </div>
+    </div>
+    <div class="cat">
+      <h4 data-t="f_cat2">Capi</h4>
+      <div class="names">
+        <div>JIAYU<small data-t="f_knit">Maglieria</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gater" id="gater">
+  <div class="wrap">
+    <div class="box">
+      <img src="gater.png" alt="Gater since 1995">
+      <div>
+        <span class="eyebrow">Gater Association</span>
+        <h2 style="margin-top:8px" data-t="g_title">La storica associazione degli agenti di tessuti del Centro-Nord.</h2>
+        <p data-t="g_p">Gabriele fa parte del gruppo che gestisce Gater, l'associazione che organizza fiere ed eventi tra aziende tessili e clienti. Per attività, calendario e adesioni il riferimento è il sito dell'associazione.</p>
+        <a class="more" href="https://www.gater.it/" target="_blank" rel="noopener" data-t="g_link">Vai al sito Gater ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contatti">
+  <div class="wrap">
+    <span class="eyebrow" data-t="ct_eye">Contatti</span>
+    <h2 data-t="ct_title">Parliamone.</h2>
+    <p class="lead" data-t="ct_sub">Siete un'azienda tessile e cercate una presenza commerciale nel Centro-Nord? Oppure volete vedere le collezioni in showroom? Scriveteci o chiamateci.</p>
+    <div class="cgrid">
+      <ul class="cl">
+        <li><span>Showroom</span><a href="https://maps.google.com/?q=Via+de'+Gandolfi+14/a,+Bologna" target="_blank" rel="noopener">Via de' Gandolfi 14/a, Bologna</a></li>
+        <li><span data-t="ct_tel">Telefono</span><a href="tel:+393513138456">+39 351 313 8456</a></li>
+        <li><span>Email</span><a href="mailto:info@gaiba.eu">info@gaiba.eu</a></li>
+        <li><span>WhatsApp</span><a href="https://wa.me/393513138456" target="_blank" rel="noopener" data-t="ct_wa">Scrivici su WhatsApp</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/gabrielegaiba1983" target="_blank" rel="noopener">Gabriele Gaiba</a></li>
+      </ul>
+      <div class="map">
+        <iframe loading="lazy" title="Mappa" src="https://maps.google.com/maps?q=Via%20de%27%20Gandolfi%2014%2Fa%2C%20Bologna&z=15&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Gaiba Gabriele – Textiles Solutions · P.IVA 04425070408</div>
+    <div>© 2026 · <a href="/privacy">Privacy</a></div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/393513138456" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.2-.2-.2-.5-.3z"/></svg>
+</a>
+
+<script>
+{
+const EN={
+ nav0:"Services",nav1:"About",nav2:"Suppliers",nav3:"Contact",
+ h_eye:"Textile sales agency · Central-Northern Italy",
+ h_title:"Your <em>external</em> sales office in Central-Northern Italy.",
+ h_sub:"We represent Italian and European mills and manufacturers, working as their sales department: we know the clients, read the market and build the right offer together.",
+ h_cta1:"Let's work together",h_cta2:"What we do for mills",
+ s1:"in textiles",s2:"showroom",s3:"our territory",
+ v_eye:"For textile companies",v_title:"More than an agent: a complete sales service.",
+ v_sub:"We are with clients every day. What we see and hear becomes shared work with you, from collection to delivery.",
+ c1t:"Market analysis",c1p:"We bring back from the field what clients ask for: articles, prices, lead times and consumption trends, turned into concrete input.",
+ c2t:"Brand positioning",c2p:"We help you define where to stand in the market: which clients, which price range, which message.",
+ c3t:"Offer optimisation",c3p:"We work with you on the collection to bring each client the right articles, based on how they buy and use them.",
+ c4t:"Sales & account management",c4p:"Visits, showroom, sampling, orders and deliveries, followed by a dedicated back office until the goods arrive.",
+ z_eye:"Our territory",z_title:"Central-Northern Italy, based in Bologna.",
+ z_p:"We visit brands, design studios and manufacturers across the main regions of Central-Northern Italy.",
+ a_eye:"About us",a_title:"Hands-on experience, working for mills and clients alike.",
+ a_p1:"Gabriele Gaiba has worked in textiles since 2004, first at a major Italian agency, then with his own business. In 2023 the team grew with Luca Vitali, a sales manager with forty years in the industry.",
+ a_p2:"A small, direct team: the person who visits clients is the same one who talks to the mills, so no information gets lost along the way.",
+ t_bo:"Back office · orders and communication",
+ sh_eye:"For clients · Showroom",sh_title:"The collections, in person.",
+ sh_p:"For brands and manufacturers: several mills in one space in Bologna, a single contact and sample books to touch. Visits by appointment.",
+ f_eye:"Companies we represent",f_title:"Partners chosen for quality and reliability.",
+ f_sub:"Italian and European mills and manufacturers we work with as agents. Click a name to visit their website.",
+ f_cat1:"Fabrics",f_cat2:"Garments",f_knit:"Knitwear",
+ g_title:"The long-standing association of textile agents in Central-Northern Italy.",
+ g_p:"Gabriele is part of the team running Gater, the association that organises fairs and events between mills and clients. For activities, calendar and membership, the association's website is the reference.",
+ g_link:"Go to the Gater website ↗",
+ ct_eye:"Contact",ct_title:"Let's talk.",
+ ct_sub:"Are you a textile company looking for a sales presence in Central-Northern Italy? Or would you like to see the collections in our showroom? Write or call us.",
+ ct_tel:"Phone",ct_wa:"Message us on WhatsApp"
+};
+const IT={};
+document.querySelectorAll('[data-t]').forEach(el=>{IT[el.dataset.t]=el.innerHTML});
+let lang='it';
+function setLang(l){
+  lang=l;const d=l==='en'?EN:IT;
+  document.querySelectorAll('[data-t]').forEach(el=>{if(d[el.dataset.t])el.innerHTML=d[el.dataset.t]});
+  document.documentElement.lang=l;
+  document.getElementById('l-it').className=l==='it'?'on':'';
+  document.getElementById('l-en').className=l==='en'?'on':'';
+}
+window.toggleLang=()=>setLang(lang==='it'?'en':'it');
+setLang('en');
+}
+</script>
+</body>
+</html>
