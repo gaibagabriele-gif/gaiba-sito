@@ -65,6 +65,7 @@ a{color:var(--smoke)}
 
   <h2>4. Cookie e strumenti simili</h2>
   <p>Il sito <strong>non usa cookie</strong>, né di profilazione né statistici, e non usa strumenti di analisi come Google Analytics. Per questo non trovi un banner dei cookie.</p>
+  <p><strong>Statistiche di visita.</strong> Per sapere quante persone visitano il sito e quali pagine guardano usiamo Cloudflare Web Analytics (Cloudflare, Inc.), uno strumento che non usa cookie, non salva nulla sul tuo dispositivo e non ti riconosce da una visita all'altra. Raccoglie solo dati tecnici e aggregati (pagina vista, sito di provenienza, paese, tipo di dispositivo e browser) che non ci permettono di identificarti.</p>
   <p>Nella memoria del tuo browser (localStorage) viene salvata soltanto la lingua che scegli (IT/EN), per mostrartela anche alla visita successiva. È un'informazione tecnica che resta sul tuo dispositivo, non ci viene inviata e puoi cancellarla in qualsiasi momento dalle impostazioni del browser. Ai sensi dell'art. 122 del Codice Privacy e delle Linee guida del Garante del 10 giugno 2021, per questi strumenti tecnici non è richiesto il consenso.</p>
   <p>I caratteri tipografici e le immagini sono ospitati direttamente sul sito: la navigazione non comporta richieste a servizi di terze parti come Google Fonts.</p>
 
@@ -72,7 +73,7 @@ a{color:var(--smoke)}
   <p>Il sito contiene semplici link a servizi di terzi (Google Maps, WhatsApp, LinkedIn, gater.it). Questi servizi si attivano solo se fai clic sul link: da quel momento si applicano le informative privacy dei rispettivi gestori, sulle quali il Titolare non ha controllo.</p>
 
   <h2>6. Destinatari e trasferimento dei dati fuori dall'UE</h2>
-  <p>I dati possono essere trattati da fornitori che ci aiutano a erogare i servizi, in qualità di responsabili o autonomi titolari: GitHub, Inc. (hosting del sito) e Google (servizio di posta elettronica di gaiba.eu). Questi fornitori possono trattare dati negli Stati Uniti; il trasferimento avviene sulla base del Data Privacy Framework UE-USA e/o delle Clausole contrattuali standard approvate dalla Commissione europea (artt. 45 e 46 GDPR).</p>
+  <p>I dati possono essere trattati da fornitori che ci aiutano a erogare i servizi, in qualità di responsabili o autonomi titolari: GitHub, Inc. (hosting del sito), Cloudflare, Inc. (statistiche di visita senza cookie) e Google (servizio di posta elettronica di gaiba.eu). Questi fornitori possono trattare dati negli Stati Uniti; il trasferimento avviene sulla base del Data Privacy Framework UE-USA e/o delle Clausole contrattuali standard approvate dalla Commissione europea (artt. 45 e 46 GDPR).</p>
   <p>I dati possono inoltre essere comunicati ai collaboratori dell'agenzia, alle aziende che rappresentiamo quando necessario per gestire la tua richiesta, al commercialista e alle autorità quando previsto dalla legge. I dati non vengono venduti né diffusi.</p>
 
   <h2>7. Per quanto tempo conserviamo i dati</h2>
@@ -116,6 +117,7 @@ a{color:var(--smoke)}
 
   <h2>4. Cookies and similar tools</h2>
   <p>The site <strong>does not use cookies</strong>, whether for profiling or statistics, and uses no analytics tools such as Google Analytics. That is why there is no cookie banner.</p>
+  <p><strong>Visit statistics.</strong> To know how many people visit the site and which pages they view, we use Cloudflare Web Analytics (Cloudflare, Inc.), a tool that uses no cookies, stores nothing on your device and does not recognise you from one visit to the next. It collects only technical, aggregated data (page viewed, referring site, country, device and browser type) that do not allow us to identify you.</p>
   <p>Only your language choice (IT/EN) is stored in your browser's local storage, so it is remembered next time. This technical setting stays on your device, is never sent to us and can be deleted at any time from your browser settings. Under Art. 122 of the Italian Privacy Code and the Italian DPA guidelines of 10 June 2021, no consent is required for such technical tools.</p>
   <p>Fonts and images are hosted on the site itself: browsing it sends no requests to third-party services such as Google Fonts.</p>
 
@@ -123,7 +125,7 @@ a{color:var(--smoke)}
   <p>The site contains plain links to third-party services (Google Maps, WhatsApp, LinkedIn, gater.it). They are activated only if you click the link; from then on, the privacy policies of those providers apply.</p>
 
   <h2>6. Recipients and transfers outside the EU</h2>
-  <p>Data may be processed by providers that help us deliver our services, as processors or independent controllers: GitHub, Inc. (website hosting) and Google (email service for gaiba.eu). These providers may process data in the United States; transfers rely on the EU-US Data Privacy Framework and/or the European Commission's Standard Contractual Clauses (Arts. 45 and 46 GDPR).</p>
+  <p>Data may be processed by providers that help us deliver our services, as processors or independent controllers: GitHub, Inc. (website hosting), Cloudflare, Inc. (cookie-free visit statistics) and Google (email service for gaiba.eu). These providers may process data in the United States; transfers rely on the EU-US Data Privacy Framework and/or the European Commission's Standard Contractual Clauses (Arts. 45 and 46 GDPR).</p>
   <p>Data may also be shared with the agency's staff, with the companies we represent where needed to handle your request, with our accountant and with authorities where required by law. Data are never sold or published.</p>
 
   <h2>7. How long we keep data</h2>
@@ -147,5 +149,6 @@ a{color:var(--smoke)}
 var s=null;try{s=localStorage.getItem('gaiba-lang')}catch(e){}set(s||((navigator.language||'it').toLowerCase().indexOf('it')===0?'it':'en'));
 document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set)})});})();
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "667315a25a684732947406fa0921c7a5"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
