@@ -81,8 +81,8 @@ header.nav.scrolled{background:rgba(244,240,234,.95);backdrop-filter:blur(10px);
 .weave{position:absolute;right:5vw;top:50%;transform:translateY(-50%);width:min(34vw,460px);height:auto;pointer-events:none;filter:drop-shadow(0 2px 2px rgba(60,60,60,.16)) drop-shadow(0 14px 22px rgba(60,60,60,.12))}
 .hero .wrap{position:relative;z-index:1;width:100%}
 .hero h1{max-width:760px}
-.hero-meta{display:flex;gap:48px;margin-top:80px;flex-wrap:wrap}
-.hero-meta div{border-top:1px solid var(--ink);padding-top:14px;min-width:150px}
+.hero-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:80px;max-width:900px}
+.hero-meta div{border-top:1px solid var(--ink);padding-top:14px;min-width:0}
 .hero-meta b{display:block;font-family:var(--sans);font-size:34px;font-weight:300;letter-spacing:-.02em}
 .hero-meta span{font-size:13px;color:var(--ink-soft)}
 
@@ -179,7 +179,7 @@ footer a{text-decoration:none}
   .weave{opacity:.18;right:-35vw;width:95vw}
   .gater{grid-template-columns:1fr;padding:48px 32px;gap:20px}
   .showroom{padding:40px 30px}
-  .hero-meta{gap:26px}
+  .hero-meta{gap:26px;grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style>
@@ -224,9 +224,9 @@ footer a{text-decoration:none}
       <a class="btn line" href="#mandanti"><span lang="it">Le aziende che rappresentiamo</span><span lang="en">Who we represent</span></a>
     </div>
     <div class="hero-meta reveal">
-      <div><b>2004</b><span lang="it">nel tessile dal</span><span lang="en">in textiles since</span></div>
-      <div><b>7</b><span lang="it">regioni seguite</span><span lang="en">regions covered</span></div>
-      <div><b>1995</b><span lang="it">gestiamo Gater, l'associazione nata nel</span><span lang="en">we run Gater, the association founded in</span></div>
+      <div><b data-n="exp">64</b><span lang="it">anni di esperienza in squadra: Gabriele dal 2004, Luca da oltre quarant'anni</span><span lang="en">years of combined experience: Gabriele since 2004, Luca for over forty years</span></div>
+      <div><b data-n="km">4,4 mln</b><span lang="it">di km percorsi per essere dai clienti: <span data-n="giri">oltre 110</span> volte il giro della Terra</span><span lang="en">km driven to be with our clients: <span data-n="giri-en">over 110</span> times around the Earth</span></div>
+      <div><b>150 m²</b><span lang="it">di showroom a Bologna, dove i clienti vengono a vedere e lavorare sui campionari</span><span lang="en">of showroom in Bologna, where clients come to see and work on the collections</span></div>
     </div>
   </div>
 </section>
@@ -405,6 +405,12 @@ footer a{text-decoration:none}
   } else { document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')}); }
   document.getElementById('y').textContent=new Date().getFullYear();
 })();
+</script>
+<script>
+(function(){try{var y=new Date().getFullYear(),a=(y-2004)+(y-1984),km=a*70000,g=Math.floor(km/40075/10)*10;
+var q=function(k){return document.querySelector('[data-n="'+k+'"]')};
+q('exp').textContent=a;q('km').textContent=(Math.floor(km/100000)/10).toString().replace('.',',')+' mln';
+q('giri').textContent='oltre '+g;q('giri-en').textContent='over '+g;}catch(e){}})();
 </script>
 </body>
 </html>
