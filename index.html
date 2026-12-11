@@ -132,6 +132,10 @@ header.nav.scrolled{background:rgba(244,240,234,.95);backdrop-filter:blur(10px);
 .showroom p{color:#4a4436}
 .showroom .addr{margin-top:28px;font-weight:600}
 
+.shots{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;margin-top:56px;align-items:end}
+.shot img{width:100%;height:auto;display:block;border-radius:22px;box-shadow:0 24px 40px -26px rgba(60,60,60,.45)}
+.shot:nth-child(2){margin-bottom:40px}
+.shot figcaption{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--smoke);margin-top:14px}
 /* TEAM */
 .team{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
 .person{border-top:1px solid var(--ink);padding-top:26px}
@@ -170,6 +174,7 @@ footer a{text-decoration:none}
   .burger{display:block}
   .menu.open{display:flex;position:absolute;top:78px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:18px;padding:26px 28px;background:var(--canvas);box-shadow:0 12px 24px -12px rgba(0,0,0,.2);font-size:17px}
   .grid3,.sup-grid,.team,.c-grid{grid-template-columns:1fr}
+  .shots{grid-template-columns:1fr 1fr;gap:12px;margin-top:36px}.shot:nth-child(2){margin-bottom:24px}.shot img{border-radius:14px}
   .split,.zone{grid-template-columns:1fr;gap:44px}
   .weave{opacity:.18;right:-35vw;width:95vw}
   .gater{grid-template-columns:1fr;padding:48px 32px;gap:20px}
@@ -306,6 +311,14 @@ footer a{text-decoration:none}
       <p lang="en">In the centre of Bologna, a space dedicated to our principals' collections: for presentations, selections and client meetings.</p>
       <p class="addr">Via de' Gandolfi 14/a · 40128 Bologna</p>
       <p style="margin-top:18px"><a class="btn line" target="_blank" rel="noopener" href="https://maps.app.goo.gl/hk9nqTL3FwqZqSjA8"><span lang="it">Apri in Maps</span><span lang="en">Open in Maps</span> ↗</a></p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="shots">
+      <figure class="shot reveal"><picture><source srcset="img/telefoni.webp" type="image/webp"><img src="img/telefoni.jpg" alt="Showroom SpazioGaiba: l'ingresso con i telefoni vintage" width="665" height="676" loading="lazy"></picture>
+        <figcaption><span lang="it">L'ingresso di SpazioGaiba</span><span lang="en">The SpazioGaiba entrance</span></figcaption></figure>
+      <figure class="shot reveal"><picture><source srcset="img/tavolo.webp" type="image/webp"><img src="img/tavolo.jpg" alt="Showroom SpazioGaiba: il tavolo con i campionari" width="520" height="669" loading="lazy"></picture>
+        <figcaption><span lang="it">Il tavolo delle selezioni</span><span lang="en">The selection table</span></figcaption></figure>
     </div>
   </div>
 </section>
